@@ -1,0 +1,10 @@
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\bin\Debug\visordeimagenes.exe.config
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\bin\Debug\visordeimagenes.exe
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\bin\Debug\visordeimagenes.pdb
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\obj\Debug\visordeimagenes.csproj.AssemblyReference.cache
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\obj\Debug\visordeimagenes.Form1.resources
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\obj\Debug\visordeimagenes.Properties.Resources.resources
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\obj\Debug\visordeimagenes.csproj.GenerateResource.cache
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\obj\Debug\visordeimagenes.csproj.CoreCompileInputs.cache
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\obj\Debug\visordeimagenes.exe
+C:\Users\obili\source\repos\visordeimagenes\visordeimagenes\obj\Debug\visordeimagenes.pdb
